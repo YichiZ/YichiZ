@@ -1,8 +1,8 @@
 ### Yichi Zhang
-AI product engineer. Co-founded FlashCut (agentic video search, 3 enterprise pilots); before that, 3 years on Google Photos shipping AI edit recommendations to 1M daily users.
+AI product engineer. Co-founded FlashCut (agentic video search). Previously Google Photos AI.
 
-- [agent-pydantic](https://github.com/YichiZ/agent-pydantic): a [live study tutor](https://main.d1bdtuu1pmh5v9.amplifyapp.com) that cites every answer to the page, and an event-intake pipeline on Celery and Postgres, both graded on accuracy, time and cost.
-- [video-agent-harness](https://github.com/YichiZ/video-agent-harness): chat with any video; answers cite timestamps you can click.
-- 2 hackathon wins building real-time voice agents: [call-whisperer-vapi](https://github.com/YichiZ/call-whisperer-vapi) (1st place) and [festival-coordinator](https://github.com/YichiZ/festival-coordinator).
+- [Tutor](https://www.lifeopsapp.com): study tutor that cites every answer to the page ([code](https://github.com/YichiZ/agent-pydantic))
+- [video-agent-harness](https://github.com/YichiZ/video-agent-harness): chat with any video, with clickable timestamps
+- [call-whisperer-vapi](https://github.com/YichiZ/call-whisperer-vapi): real-time voice agent, 1st place at a hackathon
 
-[LinkedIn](https://www.linkedin.com/in/yichizhang1/) · yuchiras.zhang@gmail.com
+[LinkedIn](https://www.linkedin.com/in/yichizhang1/)
